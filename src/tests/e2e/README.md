@@ -118,6 +118,7 @@ Tests use the Page Object Model pattern with `CalculatorPage` class:
 - `verifyCostIsDisplayed()` - Verify cost shows
 - `verifyCostRange(min, max)` - Validate cost range
 
+
 ## Expected Results
 
 All tests should:
